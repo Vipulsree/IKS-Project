@@ -1,0 +1,19 @@
+quantity,tarab_free,tarab_damped
+sympathetic_over_direct_while_bowing_dB,-10.372,
+level_1s_after_lift_dB,-7.047,-27.577
+T60_after_bow_lift_s,6.4529,2.5349
+
+octave_band,gain_dB,
+100-200 Hz,1.576,
+200-400 Hz,2.578,
+400-800 Hz,1.864,
+800-1600 Hz,1.284,
+1600-3200 Hz,0.208,
+3200-6400 Hz,-0.117,
+
+coupling_factor,sympathetic_over_direct_dB,level_1s_after_lift_dB,T60_s
+0.25,-22.413,-17.810,4.8329
+0.5,-16.392,-12.183,6.7629
+1,-10.372,-7.047,6.4529
+2,-4.351,-2.719,6.1682
+4,1.669,0.578,6.1763

@@ -1,0 +1,8 @@
+instrument,body_family,skin,radius_mm,skin_tension_N_per_m,areal_density_kg_m2,skin_wave_speed_m_per_s,f01_Hz,cavity_volume_litre,hole_area_cm2,helmholtz_Hz,n_body_modes,n_tarab,tarab_raga,sa_Hz
+sarangi,membrane,thin skin of a young goat (Bor),75.0,1364.4,0.299,67.53,344.6,2.40,11.04,184.3,578,35,Yaman,311.13
+dilruba,membrane,parchment,75.0,1364.4,0.299,67.53,344.6,2.40,4.50,153.1,578,18,Bhairav,196.00
+esraj,membrane,animal-skin belly,70.0,1364.4,0.299,67.53,369.3,1.80,5.00,184.0,497,15,Bhairavi,146.83
+sarinda,membrane,skin over the lower chamber,70.0,1364.4,0.299,67.53,369.3,1.60,7.00,207.2,497,5,Kafi,220.00
+ravanahatha,membrane,goat hide on coconut shell,55.0,1364.4,0.299,67.53,470.0,0.55,2.00,235.4,304,3,Bhairav,220.00
+chikara,membrane,hide,60.0,1364.4,0.299,67.53,430.8,0.90,3.00,219.5,365,0,-,293.66
+carnatic_violin,wooden corpus,-,-,-,-,-,-,-,-,-,15,0,-,146.83

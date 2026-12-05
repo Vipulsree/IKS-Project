@@ -1,0 +1,7 @@
+quantity,simulated,ideal_helmholtz,relative_error_percent
+fundamental frequency (Hz),306.462252,311.130000,1.500
+periodicity (autocorrelation at 1 period),0.983868,1.000000,1.613
+slips per period,1.028509,1.000000,2.851
+stick fraction of period,0.840716,0.890000,5.538
+bow-point velocity during stick (m/s),0.137850,0.140000,1.535
+peak backward velocity during slip (m/s),-1.439424,-1.132727,27.076

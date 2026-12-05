@@ -1,0 +1,22 @@
+{
+ "sarangi": {
+  "string": "sur",
+  "impedance": 0.6372682843877366,
+  "lower_edge_exponent": -2.198524656634904,
+  "upper_edge_exponent": -0.5379368840702428,
+  "schelleng_lower_exponent": -2.0,
+  "schelleng_upper_exponent": -1.0,
+  "n_helmholtz_cells": 26,
+  "n_cells": 108
+ },
+ "carnatic_violin": {
+  "string": "Sa (mandra)",
+  "impedance": 0.4476727150584526,
+  "lower_edge_exponent": -1.7472404709252287,
+  "upper_edge_exponent": -0.7649209434926122,
+  "schelleng_lower_exponent": -2.0,
+  "schelleng_upper_exponent": -1.0,
+  "n_helmholtz_cells": 17,
+  "n_cells": 108
+ }
+}

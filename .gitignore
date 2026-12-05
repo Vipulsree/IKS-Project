@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# build intermediates and logs
+report/build/
+outputs/_*.log
+outputs/_*.txt
+
+# Office lock files
+~$*

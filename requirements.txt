@@ -1,0 +1,9 @@
+# needed to run the model and all experiments
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# needed only to rebuild the report documents (report/build_report.py);
+# the build also uses a headless Chrome or Edge to print the PDF
+python-docx>=1.0
+PyMuPDF>=1.23

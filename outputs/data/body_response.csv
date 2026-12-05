@@ -1,0 +1,8 @@
+instrument,body_family,n_modes,f01_Hz,helmholtz_Hz,response_std_dB,mean_mode_T60_ms
+sarangi,membrane,578,344.6,184.3,5.66,4.83
+dilruba,membrane,578,344.6,153.1,5.55,4.65
+esraj,membrane,497,369.3,184.0,6.47,5.03
+sarinda,membrane,497,369.3,207.2,4.90,4.45
+ravanahatha,membrane,304,470.0,235.4,7.24,4.41
+chikara,membrane,365,430.8,219.5,7.58,4.42
+carnatic_violin,wooden corpus,15,-,-,13.18,56.73

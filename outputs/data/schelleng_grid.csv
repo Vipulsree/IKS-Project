@@ -1,0 +1,217 @@
+instrument,string,beta,bow_force_N,regime
+sarangi,sur,0.0400,0.05353,higher_mode
+sarangi,sur,0.0400,0.08136,higher_mode
+sarangi,sur,0.0400,0.12366,higher_mode
+sarangi,sur,0.0400,0.18796,higher_mode
+sarangi,sur,0.0400,0.28568,higher_mode
+sarangi,sur,0.0400,0.43420,higher_mode
+sarangi,sur,0.0400,0.65995,higher_mode
+sarangi,sur,0.0400,1.00306,raucous
+sarangi,sur,0.0400,1.52457,higher_mode
+sarangi,sur,0.0400,2.31721,raucous
+sarangi,sur,0.0400,3.52195,raucous
+sarangi,sur,0.0400,5.35305,raucous
+sarangi,sur,0.0495,0.05353,higher_mode
+sarangi,sur,0.0495,0.08136,higher_mode
+sarangi,sur,0.0495,0.12366,higher_mode
+sarangi,sur,0.0495,0.18796,higher_mode
+sarangi,sur,0.0495,0.28568,higher_mode
+sarangi,sur,0.0495,0.43420,higher_mode
+sarangi,sur,0.0495,0.65995,higher_mode
+sarangi,sur,0.0495,1.00306,raucous
+sarangi,sur,0.0495,1.52457,higher_mode
+sarangi,sur,0.0495,2.31721,helmholtz
+sarangi,sur,0.0495,3.52195,raucous
+sarangi,sur,0.0495,5.35305,raucous
+sarangi,sur,0.0613,0.05353,higher_mode
+sarangi,sur,0.0613,0.08136,higher_mode
+sarangi,sur,0.0613,0.12366,higher_mode
+sarangi,sur,0.0613,0.18796,higher_mode
+sarangi,sur,0.0613,0.28568,higher_mode
+sarangi,sur,0.0613,0.43420,higher_mode
+sarangi,sur,0.0613,0.65995,higher_mode
+sarangi,sur,0.0613,1.00306,higher_mode
+sarangi,sur,0.0613,1.52457,helmholtz
+sarangi,sur,0.0613,2.31721,raucous
+sarangi,sur,0.0613,3.52195,raucous
+sarangi,sur,0.0613,5.35305,raucous
+sarangi,sur,0.0758,0.05353,higher_mode
+sarangi,sur,0.0758,0.08136,higher_mode
+sarangi,sur,0.0758,0.12366,higher_mode
+sarangi,sur,0.0758,0.18796,higher_mode
+sarangi,sur,0.0758,0.28568,higher_mode
+sarangi,sur,0.0758,0.43420,higher_mode
+sarangi,sur,0.0758,0.65995,higher_mode
+sarangi,sur,0.0758,1.00306,helmholtz
+sarangi,sur,0.0758,1.52457,helmholtz
+sarangi,sur,0.0758,2.31721,raucous
+sarangi,sur,0.0758,3.52195,raucous
+sarangi,sur,0.0758,5.35305,raucous
+sarangi,sur,0.0938,0.05353,higher_mode
+sarangi,sur,0.0938,0.08136,higher_mode
+sarangi,sur,0.0938,0.12366,higher_mode
+sarangi,sur,0.0938,0.18796,higher_mode
+sarangi,sur,0.0938,0.28568,higher_mode
+sarangi,sur,0.0938,0.43420,higher_mode
+sarangi,sur,0.0938,0.65995,helmholtz
+sarangi,sur,0.0938,1.00306,helmholtz
+sarangi,sur,0.0938,1.52457,helmholtz
+sarangi,sur,0.0938,2.31721,raucous
+sarangi,sur,0.0938,3.52195,raucous
+sarangi,sur,0.0938,5.35305,raucous
+sarangi,sur,0.1161,0.05353,higher_mode
+sarangi,sur,0.1161,0.08136,higher_mode
+sarangi,sur,0.1161,0.12366,higher_mode
+sarangi,sur,0.1161,0.18796,higher_mode
+sarangi,sur,0.1161,0.28568,higher_mode
+sarangi,sur,0.1161,0.43420,higher_mode
+sarangi,sur,0.1161,0.65995,helmholtz
+sarangi,sur,0.1161,1.00306,helmholtz
+sarangi,sur,0.1161,1.52457,raucous
+sarangi,sur,0.1161,2.31721,raucous
+sarangi,sur,0.1161,3.52195,raucous
+sarangi,sur,0.1161,5.35305,raucous
+sarangi,sur,0.1437,0.05353,higher_mode
+sarangi,sur,0.1437,0.08136,higher_mode
+sarangi,sur,0.1437,0.12366,helmholtz
+sarangi,sur,0.1437,0.18796,helmholtz
+sarangi,sur,0.1437,0.28568,helmholtz
+sarangi,sur,0.1437,0.43420,helmholtz
+sarangi,sur,0.1437,0.65995,helmholtz
+sarangi,sur,0.1437,1.00306,helmholtz
+sarangi,sur,0.1437,1.52457,raucous
+sarangi,sur,0.1437,2.31721,raucous
+sarangi,sur,0.1437,3.52195,raucous
+sarangi,sur,0.1437,5.35305,raucous
+sarangi,sur,0.1778,0.05353,higher_mode
+sarangi,sur,0.1778,0.08136,higher_mode
+sarangi,sur,0.1778,0.12366,helmholtz
+sarangi,sur,0.1778,0.18796,higher_mode
+sarangi,sur,0.1778,0.28568,helmholtz
+sarangi,sur,0.1778,0.43420,helmholtz
+sarangi,sur,0.1778,0.65995,helmholtz
+sarangi,sur,0.1778,1.00306,helmholtz
+sarangi,sur,0.1778,1.52457,raucous
+sarangi,sur,0.1778,2.31721,raucous
+sarangi,sur,0.1778,3.52195,raucous
+sarangi,sur,0.1778,5.35305,raucous
+sarangi,sur,0.2200,0.05353,higher_mode
+sarangi,sur,0.2200,0.08136,higher_mode
+sarangi,sur,0.2200,0.12366,helmholtz
+sarangi,sur,0.2200,0.18796,helmholtz
+sarangi,sur,0.2200,0.28568,helmholtz
+sarangi,sur,0.2200,0.43420,helmholtz
+sarangi,sur,0.2200,0.65995,helmholtz
+sarangi,sur,0.2200,1.00306,helmholtz
+sarangi,sur,0.2200,1.52457,raucous
+sarangi,sur,0.2200,2.31721,raucous
+sarangi,sur,0.2200,3.52195,raucous
+sarangi,sur,0.2200,5.35305,raucous
+carnatic_violin,Sa (mandra),0.0400,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.59606,higher_mode
+carnatic_violin,Sa (mandra),0.0400,0.90597,higher_mode
+carnatic_violin,Sa (mandra),0.0400,1.37699,raucous
+carnatic_violin,Sa (mandra),0.0400,2.09290,raucous
+carnatic_violin,Sa (mandra),0.0400,3.18102,raucous
+carnatic_violin,Sa (mandra),0.0400,4.83487,raucous
+carnatic_violin,Sa (mandra),0.0495,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.59606,higher_mode
+carnatic_violin,Sa (mandra),0.0495,0.90597,higher_mode
+carnatic_violin,Sa (mandra),0.0495,1.37699,higher_mode
+carnatic_violin,Sa (mandra),0.0495,2.09290,helmholtz
+carnatic_violin,Sa (mandra),0.0495,3.18102,raucous
+carnatic_violin,Sa (mandra),0.0495,4.83487,raucous
+carnatic_violin,Sa (mandra),0.0613,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.59606,higher_mode
+carnatic_violin,Sa (mandra),0.0613,0.90597,higher_mode
+carnatic_violin,Sa (mandra),0.0613,1.37699,higher_mode
+carnatic_violin,Sa (mandra),0.0613,2.09290,higher_mode
+carnatic_violin,Sa (mandra),0.0613,3.18102,raucous
+carnatic_violin,Sa (mandra),0.0613,4.83487,raucous
+carnatic_violin,Sa (mandra),0.0758,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.59606,higher_mode
+carnatic_violin,Sa (mandra),0.0758,0.90597,higher_mode
+carnatic_violin,Sa (mandra),0.0758,1.37699,helmholtz
+carnatic_violin,Sa (mandra),0.0758,2.09290,raucous
+carnatic_violin,Sa (mandra),0.0758,3.18102,raucous
+carnatic_violin,Sa (mandra),0.0758,4.83487,raucous
+carnatic_violin,Sa (mandra),0.0938,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.59606,higher_mode
+carnatic_violin,Sa (mandra),0.0938,0.90597,helmholtz
+carnatic_violin,Sa (mandra),0.0938,1.37699,helmholtz
+carnatic_violin,Sa (mandra),0.0938,2.09290,raucous
+carnatic_violin,Sa (mandra),0.0938,3.18102,raucous
+carnatic_violin,Sa (mandra),0.0938,4.83487,raucous
+carnatic_violin,Sa (mandra),0.1161,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.39217,higher_mode
+carnatic_violin,Sa (mandra),0.1161,0.59606,helmholtz
+carnatic_violin,Sa (mandra),0.1161,0.90597,helmholtz
+carnatic_violin,Sa (mandra),0.1161,1.37699,raucous
+carnatic_violin,Sa (mandra),0.1161,2.09290,raucous
+carnatic_violin,Sa (mandra),0.1161,3.18102,raucous
+carnatic_violin,Sa (mandra),0.1161,4.83487,raucous
+carnatic_violin,Sa (mandra),0.1437,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.1437,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.1437,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.1437,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.1437,0.25802,higher_mode
+carnatic_violin,Sa (mandra),0.1437,0.39217,helmholtz
+carnatic_violin,Sa (mandra),0.1437,0.59606,helmholtz
+carnatic_violin,Sa (mandra),0.1437,0.90597,helmholtz
+carnatic_violin,Sa (mandra),0.1437,1.37699,raucous
+carnatic_violin,Sa (mandra),0.1437,2.09290,raucous
+carnatic_violin,Sa (mandra),0.1437,3.18102,raucous
+carnatic_violin,Sa (mandra),0.1437,4.83487,raucous
+carnatic_violin,Sa (mandra),0.1778,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.1778,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.1778,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.1778,0.16976,higher_mode
+carnatic_violin,Sa (mandra),0.1778,0.25802,helmholtz
+carnatic_violin,Sa (mandra),0.1778,0.39217,helmholtz
+carnatic_violin,Sa (mandra),0.1778,0.59606,helmholtz
+carnatic_violin,Sa (mandra),0.1778,0.90597,helmholtz
+carnatic_violin,Sa (mandra),0.1778,1.37699,raucous
+carnatic_violin,Sa (mandra),0.1778,2.09290,raucous
+carnatic_violin,Sa (mandra),0.1778,3.18102,raucous
+carnatic_violin,Sa (mandra),0.1778,4.83487,raucous
+carnatic_violin,Sa (mandra),0.2200,0.04835,higher_mode
+carnatic_violin,Sa (mandra),0.2200,0.07349,higher_mode
+carnatic_violin,Sa (mandra),0.2200,0.11169,higher_mode
+carnatic_violin,Sa (mandra),0.2200,0.16976,helmholtz
+carnatic_violin,Sa (mandra),0.2200,0.25802,helmholtz
+carnatic_violin,Sa (mandra),0.2200,0.39217,helmholtz
+carnatic_violin,Sa (mandra),0.2200,0.59606,helmholtz
+carnatic_violin,Sa (mandra),0.2200,0.90597,higher_mode
+carnatic_violin,Sa (mandra),0.2200,1.37699,raucous
+carnatic_violin,Sa (mandra),0.2200,2.09290,raucous
+carnatic_violin,Sa (mandra),0.2200,3.18102,raucous
+carnatic_violin,Sa (mandra),0.2200,4.83487,raucous
